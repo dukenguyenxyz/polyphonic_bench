@@ -1,0 +1,3 @@
+b86d4f7b6a5407d8f4c31898a242ce6793d3dde6f88b77a63d8b19ca15c172b4  datasets/wiktionary/manifest.json
+992fb8f9368bdab9c7cd85b82539998532430c0951d9b2668861e2691ced9224  datasets/wiktionary/readings.jsonl
+59ccea9ecf035f08348ff3884e6b9e5f846b959f35555ea598ebc9cfd36264eb  datasets/xxt/manifest.json

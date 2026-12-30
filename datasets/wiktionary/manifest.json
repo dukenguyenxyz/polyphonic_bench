@@ -1,0 +1,153 @@
+{
+  "counts": {
+    "dev.csv": {
+      "characters": 899,
+      "rows": 6097
+    },
+    "localities/qz/dev.csv": {
+      "characters": 359,
+      "rows": 616
+    },
+    "localities/qz/test.csv": {
+      "characters": 90,
+      "rows": 140
+    },
+    "localities/qz/train-monophonic.csv": {
+      "characters": 2545,
+      "rows": 3603
+    },
+    "localities/sh/dev.csv": {
+      "characters": 376,
+      "rows": 506
+    },
+    "localities/sh/test.csv": {
+      "characters": 94,
+      "rows": 113
+    },
+    "localities/sh/train-monophonic.csv": {
+      "characters": 2656,
+      "rows": 3054
+    },
+    "localities/sx/dev.csv": {
+      "characters": 169,
+      "rows": 229
+    },
+    "localities/sx/test.csv": {
+      "characters": 42,
+      "rows": 48
+    },
+    "localities/sx/train-monophonic.csv": {
+      "characters": 1366,
+      "rows": 1649
+    },
+    "localities/sz/dev.csv": {
+      "characters": 207,
+      "rows": 271
+    },
+    "localities/sz/test.csv": {
+      "characters": 52,
+      "rows": 62
+    },
+    "localities/sz/train-monophonic.csv": {
+      "characters": 1634,
+      "rows": 1837
+    },
+    "localities/tw/dev.csv": {
+      "characters": 252,
+      "rows": 373
+    },
+    "localities/tw/test.csv": {
+      "characters": 63,
+      "rows": 88
+    },
+    "localities/tw/train-monophonic.csv": {
+      "characters": 1663,
+      "rows": 2191
+    },
+    "localities/xm/dev.csv": {
+      "characters": 365,
+      "rows": 620
+    },
+    "localities/xm/test.csv": {
+      "characters": 91,
+      "rows": 148
+    },
+    "localities/xm/train-monophonic.csv": {
+      "characters": 2561,
+      "rows": 3681
+    },
+    "localities/zz/dev.csv": {
+      "characters": 332,
+      "rows": 535
+    },
+    "localities/zz/test.csv": {
+      "characters": 83,
+      "rows": 126
+    },
+    "localities/zz/train-monophonic.csv": {
+      "characters": 2359,
+      "rows": 3226
+    },
+    "test.csv": {
+      "characters": 225,
+      "rows": 1430
+    },
+    "train-monophonic.csv": {
+      "characters": 10322,
+      "rows": 41536
+    }
+  },
+  "dataset": "wiktionary",
+  "hygiene_rules": [
+    "single-syllable parse_modern() including multi-tone rejection",
+    "100% Wiktionary Lua IPA coverage via ipa_realizations() (drops Hokkien -- light tone, unmapped regional tags, and missing regional POJ finals)",
+    "Cantonese changed-tone monophonic training deduplication (152 duplicates removed; 2 unique changed-tone train items and all 32 dev / 5 test changed-tone rows preserved)",
+    "7-locality split assignment preserved for identical 225-char test and 899-char dev splits; Option B default matched localities = (xm, zz, sh, sz)"
+  ],
+  "inputs": {
+    "wiktionary/readings.jsonl": "992fb8f9368bdab9c7cd85b82539998532430c0951d9b2668861e2691ced9224"
+  },
+  "matched_localities_option_b": [
+    "xm",
+    "zz",
+    "sh",
+    "sz"
+  ],
+  "outputs": {
+    "dev.csv": "e33981a348f222ccb826a8500ae5a598b86490724047fe7207aef155399cb0cf",
+    "localities/qz/dev.csv": "bd055c60d5063c52ed9f232c81fb3996ea558e39dc3cd791e9a0cf259956eb4c",
+    "localities/qz/test.csv": "e4e0db799f73b4f978b789b019e163467140a00f2aa7723fe549f3ac461fa9dd",
+    "localities/qz/train-monophonic.csv": "2499c58fac07fa04544136c65286609ab4ebc02e0e49b5cc8c73b221e7d4fccf",
+    "localities/sh/dev.csv": "71ff22d615ee9f236483575e25db49715d37cdbce47515d8579c2a14ec16d885",
+    "localities/sh/test.csv": "a629acb05749c34480394529e7d8682f4d42d8861674934f5efa656ab24b19d6",
+    "localities/sh/train-monophonic.csv": "6eb6fd590666ec02cbcc12dee3e77b92f5a5cd78ba8c4565eedab452869a038a",
+    "localities/sx/dev.csv": "fa02a136c5555767add1557756649323e65e4208bdac18cd46e0a6c267ea6939",
+    "localities/sx/test.csv": "51a6bbfa03bcd5f153ba1137f1dc26cc6756e4e833bfe5bf8e3ba6fcded3268c",
+    "localities/sx/train-monophonic.csv": "e839452458a4096b96641b3405318a300147a0eeb0017f3b2ef9d458763d4800",
+    "localities/sz/dev.csv": "c564e4b142e832ffa2161809632233106945e7de1f7a317c2a560dc7b9696cf4",
+    "localities/sz/test.csv": "6b84f5def3ed2f64995090fd36a4e6f96b493a8598003691cc426dc8625ce927",
+    "localities/sz/train-monophonic.csv": "71598e5da0acd339ba5f673244d5f4aeb327b158a70bd70e874a2b653a19af5c",
+    "localities/tw/dev.csv": "ad595249c6f60830a437f299118885b682eab5107f1de11da98cbfdb63145103",
+    "localities/tw/test.csv": "3773977c4ca7271448a39b0c19d9d06b75d356ff5b84ac4947cfa93559b0e1de",
+    "localities/tw/train-monophonic.csv": "93985941cae5bed56fbeed54adbe8eb5388dcb8ce7af9a540d4c73d01642a577",
+    "localities/xm/dev.csv": "089d2711162d4a4632d62476d011b4a12b3aaacbbb186def230bfce470be3f57",
+    "localities/xm/test.csv": "a082fdb856bc2ef712f5fc0b55c237d735541121eb3fd6a989d62ad4c59a3b0f",
+    "localities/xm/train-monophonic.csv": "a39cc1cbd0b4c3d0e40ded6374390c507eb1703622e51ac70e6085fc0af3688a",
+    "localities/zz/dev.csv": "1e34c4eb8440fa8465d02b06de4ff18c5ae50db80db702b6cd081eb6700fb577",
+    "localities/zz/test.csv": "ab1dfe0fb027bbd3300382a68d70ed32dadc21ad1aea9fd95ab0964fa0d7869b",
+    "localities/zz/train-monophonic.csv": "c01c68205106a7f9bf21ab17277f0a4e8f2fea76b8a7170a77a3810e91453bc1",
+    "test.csv": "f67fa49e29811a5f410a8f831d584778f819ac338092d18d3c9f9cd2f6cd3640",
+    "train-monophonic.csv": "372da3fee25f5bc7608f6d40236e077a97dfa9c198f6797f74189b9b971201a2"
+  },
+  "published_localities": [
+    "tw",
+    "xm",
+    "qz",
+    "zz",
+    "sh",
+    "sz",
+    "sx"
+  ],
+  "schema_version": 2,
+  "seed": 42
+}
